@@ -25,9 +25,9 @@ Full Stack Developer (Software Engineer) with 4+ years of experience developing 
     <img src="https://img.icons8.com/fluency/48/tailwind_css.png" alt="tailwind_css"/>
     <img src="https://img.icons8.com/nolan/50/php-logo.png" alt="php-logo"/>
 </p>
-
+<!-- 
 ### Tools
-<!-- ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![JSON](https://img.shields.io/badge/JSON-gold?style=for-the-badge&logo=JSON%20web%20tokens)
 ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
