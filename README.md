@@ -7,11 +7,7 @@
 <hr /> 
 
 ### About me
-I am a <b>Full Stack Web Developer</b> with a technical background in programming and professional experience in web development. In 2025, I graduated with a Technical Degree in Programming from CAECE University, strengthening my foundation in software development, logic, and best practices.
-
-I work across both frontend and backend development, adapting to different technologies and project requirements. I focus on building clear, maintainable, and scalable solutions with an emphasis on code quality and user experience.
-
-I am a curious and persistent developer, committed to continuous learning and long-term professional growth.
+Full Stack Developer (Software Engineer) with 4+ years of experience developing web applications with Vue.js, Node.js and PHP/WordPress on AWS and Azure DevOps. I cover the full delivery cycle: frontend and backend development, automated testing, CI/CD, technical documentation and work in Scrum teams. I use AI-assisted development tools (GitHub Copilot, Claude, Gemini) daily. I look for projects with more technical complexity and greater responsibility.
 
 ### Languages, Frameworks y Libreries
 <p align="center">
