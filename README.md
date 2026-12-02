@@ -7,7 +7,7 @@
 <hr /> 
 
 ### About me
-Full Stack Developer (Software Engineer) with 4+ years of experience developing web applications with Vue.js, Node.js and PHP/WordPress on AWS and Azure DevOps. I cover the full delivery cycle: frontend and backend development, automated testing, CI/CD, technical documentation and work in Scrum teams. I use AI-assisted development tools (GitHub Copilot, Claude, Gemini) daily. I look for projects with more technical complexity and greater responsibility.
+Full Stack Developer with 4+ years of experience developing web applications using Vue.js, Node.js, PHP/WordPress, and .NET, deployed on AWS and Azure DevOps. I work on internal communication and notification platforms for employees, utilizing serverless architectures, Scrum methodologies, Git, CI/CD pipelines, automated testing (Jest and Vitest), and technical documentation. I use AI-assisted development tools (GitHub Copilot, Claude) on a daily basis. I hold a degree in International Trade and a technical qualification in Programming. I am seeking projects with greater technical complexity and increased responsibility.
 
 ### Languages, Frameworks y Libreries
 <p align="center">
