@@ -27,7 +27,7 @@ Full Stack Developer (Software Engineer) with 4+ years of experience developing 
 </p>
 
 ### Tools
-<!-- ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) -->
+<!-- ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![JSON](https://img.shields.io/badge/JSON-gold?style=for-the-badge&logo=JSON%20web%20tokens)
 ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
@@ -45,7 +45,7 @@ Full Stack Developer (Software Engineer) with 4+ years of experience developing 
 ![Windows](https://img.shields.io/badge/Windows-0a064d?style=for-the-badge&logo=windows&logoColor=white)
 ![NPM](https://img.shields.io/badge/NPM-critical.svg?style=for-the-badge&logo=npm&logoColor=white)
 ![Yarn](https://img.shields.io/badge/yarn-yellow.svg?style=for-the-badge&logo=yarn&logoColor=white)
-![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-7c2d37.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-7c2d37.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white) -->
 <hr />
 
 <!-- ### Other information -->
