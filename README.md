@@ -11,7 +11,7 @@ Full Stack Developer with 4+ years of experience developing web applications usi
 
 ### Tech Stack
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,sass,js,vue,react,nodejs,php,python,dotnet,mysql,wordpress,bootstrap,tailwind&perline=7" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=html,css,sass,js,vue,react,nodejs,php,python,mysql,wordpress,bootstrap,tailwind&perline=7" alt="Tech stack" />
 </p>
 
 ### Tools & Platforms
