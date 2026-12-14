@@ -9,44 +9,33 @@
 ### About me
 Full Stack Developer with 4+ years of experience developing web applications using Vue.js, Node.js, PHP/WordPress, and .NET, deployed on AWS and Azure DevOps. I work on internal communication and notification platforms for employees, utilizing serverless architectures, Scrum methodologies, Git, CI/CD pipelines, automated testing (Jest and Vitest), and technical documentation. I use AI-assisted development tools (GitHub Copilot, Claude) on a daily basis. I hold a degree in International Trade and a technical qualification in Programming. I am seeking projects with greater technical complexity and increased responsibility.
 
-### Languages, Frameworks y Libreries
+### Tech Stack
 <p align="center">
-    <img src="https://img.icons8.com/color/50/000000/html-5--v1.png" alt="HTML" title="HTML">
-    <img src="https://img.icons8.com/color/50/000000/css3.png" alt="CSS" title="CSS">
-    <img src="https://img.icons8.com/color/48/000000/sass.png" alt="SASS" title="SASS">
-    <img src="https://img.icons8.com/color/50/000000/javascript--v1.png" alt="Javascrript" title="Javascript">
-    <img src="https://img.icons8.com/color/48/000000/vue-js.png" alt="Vue Js" title="Vue Js"/>
-    <img src="https://img.icons8.com/external-vitaliy-gorbachev-blue-vitaly-gorbachev/48/000000/external-atom-nuclear-energy-vitaliy-gorbachev-blue-vitaly-gorbachev.png" alt="React Js" title="React Js">
-    <img src="https://img.icons8.com/fluency/48/000000/node-js.png" alt="Node Js" title="Node Js" />
-    <img src="https://img.icons8.com/color/50/000000/python--v1.png" alt="Python" title="Python">
-    <img src="https://img.icons8.com/color/50/000000/mysql-logo.png" alt="MySQL" title="MySQL">
-    <img src="https://img.icons8.com/arcade/50/wordpress.png" alt="wordpress">
-    <img src="https://img.icons8.com/color/50/000000/bootstrap.png" alt="Bootstrap" title="Bootstrap">
-    <img src="https://img.icons8.com/fluency/48/tailwind_css.png" alt="tailwind_css"/>
-    <img src="https://img.icons8.com/nolan/50/php-logo.png" alt="php-logo"/>
+  <img src="https://skillicons.dev/icons?i=html,css,sass,js,vue,react,nodejs,php,python,dotnet,mysql,wordpress,bootstrap,tailwind&perline=7" alt="Tech stack" />
 </p>
-<!-- 
-### Tools
-![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![JSON](https://img.shields.io/badge/JSON-gold?style=for-the-badge&logo=JSON%20web%20tokens)
-![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%237209b5.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-fff.svg?style=for-the-badge&logo=github&logoColor=black)
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078e7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![GitHub Desktop](https://img.shields.io/badge/github%20desktop-%237208e1.svg?style=for-the-badge&logo=github&logoColor=white)
-![Outlook](https://img.shields.io/badge/Outlook-b800cc?style=for-the-badge&logo=microsoft-outlook&logoColor=white)
-![Netlify](https://img.shields.io/badge/netlify-005555.svg?style=for-the-badge&logo=netlify&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-darkgrey.svg?style=for-the-badge&logo=notion&logoColor=white) 
-![CodePen](https://img.shields.io/badge/Codepen-1c7828?style=for-the-badge&logo=codepen&logoColor=white)
-![Repl.it](https://img.shields.io/badge/Repl.it-grey.svg?style=for-the-badge&logo=replit&logoColor=white)
-![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0a064d?style=for-the-badge&logo=windows&logoColor=white)
-![NPM](https://img.shields.io/badge/NPM-critical.svg?style=for-the-badge&logo=npm&logoColor=white)
-![Yarn](https://img.shields.io/badge/yarn-yellow.svg?style=for-the-badge&logo=yarn&logoColor=white)
-![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-7c2d37.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-<hr /> -->
+
+### Tools & Platforms
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,azure,aws,vscode,visualstudio" alt="Tools" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude%20AI-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude AI" />
+  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/GitHub%20Copilot-24292F?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
+  <img src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white" alt="Azure DevOps" />
+  <img src="https://img.shields.io/badge/MySQL%20Workbench-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL Workbench" />
+  <img src="https://img.shields.io/badge/JSON-333333?style=flat-square&logo=json&logoColor=white" alt="JSON" />
+  <img src="https://img.shields.io/badge/Power%20Apps-742774?style=flat-square&logo=powerapps&logoColor=white" alt="Power Apps" />
+  <img src="https://img.shields.io/badge/Power%20Automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white" alt="Power Automate" />
+</p>
+
+### Skills
+- Full Stack Web Development & Software Design
+- AI Agents, Workflow Integration & Machine Learning
+- Build, Configuration & Release Management
+- UX, Accessibility & Web Standards
+- Debugging & Technical Documentation
+<hr />
 
 <!-- ### Other information -->
 <!-- Nowadays, my favourite language is ![Javascript](https://img.shields.io/badge/-javascript-F1E05A) -->
